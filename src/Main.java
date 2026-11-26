@@ -26,7 +26,7 @@ public class Main {
             }
 
         }catch(Exception e) {
-            System.out.println("Erro: " + e);
+            JOptionPane.showMessageDialog(null,"Erro " + e);
         }
 
         resultado = JOptionPane.showConfirmDialog(null,"O arquivo possui cabeçalho?");
@@ -63,7 +63,7 @@ public class Main {
                 JOptionPane.showMessageDialog(null, "Arquivo escolhido: " + arquivo.getName() + "\nNumero de linhas do arquivo: " + TotalLin);
 
                 if(TotalLin <= 0) {
-                    System.out.println("O arquivo está vazio");
+                    JOptionPane.showMessageDialog(null, "O arquivo esta vazio");
                     return;
                 }
                 else{
@@ -123,10 +123,10 @@ public class Main {
             }
             catch(Exception e)
             {
-                System.out.println("Erro: " + e);
+                JOptionPane.showMessageDialog(null,"Erro " + e);
             }
         }
         else
-            System.out.println("Nenhum arquivo escolhido");
+            JOptionPane.showMessageDialog(null,"Nenhum arquivo escolhido");
     }
 }
